@@ -1,3 +1,7 @@
+Migrated to:
+https://codeberg.org/Geeene/AkdTimerGV
+
+
 Timer for Fire Emblem Draft Racing. Use at http://geeene.xyz/
 Largely Inspired by the Original Racetime-Coordinator by Akd (http://schwjm.me/race-coordinator/)
 
